@@ -1,7 +1,7 @@
 // tracker.js
 if (!sessionStorage.getItem('visit_registered')) {
   
-  fetch('https://visitor-tracker.tu-usuario.workers.dev', { // ⚠️ CAMBIA ESTA URL POR LA TUYA
+  fetch('https://visitor-tracker.cabanasbosquemevak.workers.dev/', {
     method: 'POST'
   })
   .then(response => response.json())
