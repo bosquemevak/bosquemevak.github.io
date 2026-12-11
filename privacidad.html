@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad | Bosque Mevak - Desarrollo Inmobiliario</title>
+    <meta name="description" content="Política de Privacidad de Bosque Mevak. Conoce cómo protegemos y utilizamos tus datos personales.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-primary: #1a1a1a;
+            --color-secondary: #2d2d2d;
+            --color-accent: #8b7355;
+            --color-accent-light: #a89070;
+            --color-text: #333333;
+            --color-text-light: #666666;
+            --color-bg: #fafafa;
+            --color-white: #ffffff;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--color-primary);
+            color: var(--color-white);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--color-white);
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--color-accent-light);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        nav ul li a {
+            color: var(--color-white);
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul li a:hover {
+            color: var(--color-accent-light);
+        }
+
+        /* Hero de la página */
+        .page-hero {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: var(--color-white);
+            padding: 5rem 2rem 4rem;
+            text-align: center;
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .page-hero p {
+            font-size: 1.1rem;
+            color: var(--color-accent-light);
+            max-width: 600px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        .breadcrumb {
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.7);
+        }
+
+        .breadcrumb a {
+            color: var(--color-accent-light);
+            text-decoration: none;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        /* Contenido principal */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .last-update {
+            background-color: var(--color-white);
+            border-left: 4px solid var(--color-accent);
+            padding: 1rem 1.5rem;
+            margin-bottom: 3rem;
+            border-radius: 4px;
+            font-size: 0.95rem;
+            color: var(--color-text-light);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .last-update strong {
+            color: var(--color-primary);
+        }
+
+        section {
+            background-color: var(--color-white);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+        }
+
+        section h2 {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            color: var(--color-primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 2px solid var(--color-accent);
+            font-weight: 600;
+        }
+
+        section h3 {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            color: var(--color-secondary);
+            margin: 1.5rem 0 1rem;
+            font-weight: 600;
+        }
+
+        section p {
+            margin-bottom: 1.2rem;
+            color: var(--color-text);
+            text-align: justify;
+        }
+
+        section ul, section ol {
+            margin: 1rem 0 1.5rem 2rem;
+            color: var(--color-text);
+        }
+
+        section li {
+            margin-bottom: 0.7rem;
+            line-height: 1.7;
+        }
+
+        section strong {
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background-color: #f8f5f0;
+            border-left: 4px solid var(--color-accent);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 4px;
+        }
+
+        .highlight-box p {
+            margin-bottom: 0;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+            color: var(--color-white);
+            padding: 2.5rem;
+            border-radius: 8px;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .contact-info h3 {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+            color: var(--color-white);
+        }
+
+        .contact-info p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info a {
+            color: var(--color-accent-light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--color-white);
+            text-decoration: underline;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.9rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--color-accent);
+            color: var(--color-white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--color-accent-light);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-white);
+            border: 2px solid var(--color-accent-light);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--color-accent-light);
+            color: var(--color-primary);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--color-primary);
+            color: rgba(255,255,255,0.8);
+            padding: 3rem 2rem 2rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-family: var(--font-heading);
+            color: var(--color-white);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            display: block;
+        }
+
+        .footer-section a:hover {
+            color: var(--color-accent-light);
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgba(255,255,255,0.6);
+        }
+
+        .footer-bottom a {
+            color: var(--color-accent-light);
+            text-decoration: none;
+        }
+
+        .footer-bottom a:hover {
+            text-decoration: underline;
+        }
+
+        /* WhatsApp flotante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            z-index: 99;
+            transition: transform 0.3s ease;
+            font-size: 1.8rem;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .page-hero h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 1.5rem;
+            }
+
+            section h2 {
+                font-size: 1.5rem;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">BOSQUE <span>MEVAK</span></a>
+            <ul>
+                <li><a href="index.html#inicio">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li><a href="index.html#galeria">Galería</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <h1>Política de Privacidad</h1>
+        <p>Tu privacidad es importante para nosotros. Conoce cómo protegemos tus datos personales.</p>
+        <div class="breadcrumb">
+            <a href="index.html">Inicio</a> / <span>Política de Privacidad</span>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <main>
+
+        <div class="last-update">
+            <strong>Última actualización:</strong> 11 de diciembre de 2026
+        </div>
+
+        <section>
+            <h2>1. Identidad y Domicilio del Responsable</h2>
+            <p>
+                <strong>Bosque Mevak</strong>, con domicilio en Tecolotlán, Jalisco, México, y correo electrónico de contacto 
+                <a href="mailto:bosquemevak@gmail.com" style="color: var(--color-accent);">bosquemevak@gmail.com</a>, 
+                es responsable del tratamiento de sus datos personales.
+            </p>
+            <p>
+                Esta Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos y protegemos la información 
+                personal que nos proporcionan los usuarios a través de nuestro sitio web 
+                <a href="https://bosquemevak.com" style="color: var(--color-accent);">https://bosquemevak.com</a>, 
+                en cumplimiento con la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)</strong> 
+                y su Reglamento, así como demás disposiciones aplicables en los Estados Unidos Mexicanos.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Datos Personales que Recopilamos</h2>
+            <p>Para brindar nuestros servicios de desarrollo inmobiliario, podemos recopilar los siguientes datos personales:</p>
+            
+            <h3>Datos de identificación y contacto:</h3>
+            <ul>
+                <li>Nombre completo</li>
+                <li>Correo electrónico</li>
+                <li>Número de teléfono</li>
+                <li>Dirección</li>
+            </ul>
+
+            <h3>Datos recopilados automáticamente:</h3>
+            <ul>
+                <li>Dirección IP</li>
+                <li>Tipo y versión del navegador</li>
+                <li>Sistema operativo</li>
+                <li>Páginas visitadas y tiempo de permanencia</li>
+                <li>Información sobre el dispositivo de acceso</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p><strong>Nota importante:</strong> En ningún caso recopilamos datos personales sensibles (origen racial, opiniones políticas, creencias religiosas, salud, vida sexual, etc.) a menos que sea estrictamente necesario y con su consentimiento expreso.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>3. Finalidades del Tratamiento de Datos</h2>
+            
+            <h3>Finalidades primarias:</h3>
+            <p>Los datos personales que recopilamos serán utilizados para las siguientes finalidades necesarias para prestar nuestros servicios:</p>
+            <ul>
+                <li>Atender sus solicitudes de información sobre nuestros proyectos inmobiliarios (cabañas y terrenos).</li>
+                <li>Brindar asesoría personalizada sobre nuestras opciones de inversión y desarrollo.</li>
+                <li>Agendar y coordinar visitas al proyecto Bosque Mevak.</li>
+                <li>Enviar cotizaciones y propuestas comerciales.</li>
+                <li>Gestionar procesos de compra, reserva o apartación de propiedades.</li>
+                <li>Dar seguimiento post-venta a nuestros clientes.</li>
+            </ul>
+
+            <h3>Finalidades secundarias:</h3>
+            <p>Con su consentimiento, también podremos utilizar sus datos para:</p>
+            <ul>
+                <li>Enviar información sobre nuevos proyectos, promociones y ofertas especiales.</li>
+                <li>Realizar encuestas de satisfacción para mejorar nuestros servicios.</li>
+                <li>Invitarle a eventos relacionados con nuestros desarrollos inmobiliarios.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p>Si no desea que sus datos personales sean tratados para finalidades secundarias, puede enviarnos un correo electrónico a <a href="mailto:bosquemevak@gmail.com" style="color: var(--color-accent);">bosquemevak@gmail.com</a> indicando su negativa.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>4. Transferencia de Datos Personales</h2>
+            <p>
+                Bosque Mevak no vende, intercambia ni transfiere sus datos personales a terceros ajenos a nuestra organización, 
+                salvo en los siguientes casos:
+            </p>
+            <ul>
+                <li>Cuando sea requerido por autoridades competentes en cumplimiento de obligaciones legales.</li>
+                <li>Con proveedores de servicios que nos apoyan en la operación del sitio web (hosting, análisis de tráfico), bajo estrictos acuerdos de confidencialidad.</li>
+                <li>En procesos de compraventa de propiedades, con notarios, registradores públicos e instituciones financieras involucradas.</li>
+                <li>Con su consentimiento expreso y previo.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. Uso de Cookies y Tecnologías de Rastreo</h2>
+            <p>
+                Nuestro sitio web utiliza cookies y tecnologías similares para mejorar su experiencia de navegación. Las cookies 
+                son pequeños archivos de texto que se almacenan en su dispositivo cuando visita nuestro sitio.
+            </p>
+
+            <h3>Tipos de cookies que utilizamos:</h3>
+            <ul>
+                <li><strong>Cookies esenciales:</strong> Necesarias para el funcionamiento básico del sitio.</li>
+                <li><strong>Cookies de rendimiento:</strong> Nos permiten analizar cómo los usuarios interactúan con el sitio (Google Analytics).</li>
+                <li><strong>Cookies de publicidad:</strong> Utilizadas para mostrar anuncios relevantes (Google AdSense).</li>
+                <li><strong>Cookies de funcionalidad:</strong> Recuerdan sus preferencias (idioma, región).</li>
+            </ul>
+
+            <h3>¿Cómo gestionar las cookies?</h3>
+            <p>
+                Puede configurar su navegador para rechazar cookies o alertarle cuando se envíen. Sin embargo, al hacerlo, 
+                algunas funciones del sitio podrían no estar disponibles. A continuación, enlaces a las instrucciones de 
+                los navegadores más comunes:
+            </p>
+            <ul>
+                <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" style="color: var(--color-accent);">Google Chrome</a></li>
+                <li><a href="https://support.mozilla.org/es/kb/cookies-informacion-que-los-sitios-web-guardan-en-" target="_blank" style="color: var(--color-accent);">Mozilla Firefox</a></li>
+                <li><a href="https://support.apple.com/es-mx/guide/safari/sfri11471/mac" target="_blank" style="color: var(--color-accent);">Safari</a></li>
+                <li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09" target="_blank" style="color: var(--color-accent);">Microsoft Edge</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. Seguridad de los Datos</h2>
+            <p>
+                Bosque Mevak implementa medidas de seguridad administrativas, técnicas y físicas para proteger sus datos 
+                personales contra daño, pérdida, alteración, destrucción, uso, acceso o tratamiento no autorizado.
+            </p>
+            <p>Estas medidas incluyen, entre otras:</p>
+            <ul>
+                <li>Conexiones cifradas mediante protocolo HTTPS/SSL.</li>
+                <li>Acceso restringido a la información personal solo al personal autorizado.</li>
+                <li>Almacenamiento seguro de datos en servidores protegidos.</li>
+                <li>Capacitación continua al personal en materia de protección de datos.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>7. Derechos ARCO</h2>
+            <p>
+                Usted tiene derecho a conocer qué datos personales tenemos de usted, para qué los utilizamos y las condiciones 
+                del uso que les damos (<strong>Acceso</strong>). Asimismo, es su derecho solicitar la corrección de su información 
+                personal en caso de que esté desactualizada, sea inexacta o incompleta (<strong>Rectificación</strong>); que la 
+                eliminemos de nuestros registros o bases de datos cuando considere que la misma no está siendo utilizada conforme 
+                a los principios, deberes y obligaciones previstas en la normativa (<strong>Cancelación</strong>); así como 
+                oponerse al uso de sus datos personales para fines específicos (<strong>Oposición</strong>).
+            </p>
+
+            <h3>¿Cómo ejercer sus derechos ARCO?</h3>
+            <p>Para ejercer cualquiera de estos derechos, debe enviar una solicitud por escrito a:</p>
+            <ul>
+                <li><strong>Correo electrónico:</strong> <a href="mailto:bosquemevak@gmail.com" style="color: var(--color-accent);">bosquemevak@gmail.com</a></li>
+                <li><strong>Asunto del correo:</strong> "Solicitud de ejercicio de derechos ARCO"</li>
+            </ul>
+
+            <p>La solicitud debe contener:</p>
+            <ol>
+                <li>Nombre completo del titular.</li>
+                <li>Domicilio u otro medio para comunicar la respuesta.</li>
+                <li>Documentos que acrediten su identidad o, en su caso, la representación legal.</li>
+                <li>Descripción clara y precisa de los datos personales respecto de los que se busca ejercer alguno de los derechos.</li>
+                <li>Cualquier otro elemento o documento que facilite la localización de los datos personales.</li>
+            </ol>
+
+            <div class="highlight-box">
+                <p><strong>Tiempo de respuesta:</strong> Responderemos a su solicitud en un plazo máximo de <strong>20 días hábiles</strong> contados a partir de la recepción de la misma. La respuesta se comunicará por el medio indicado en su solicitud.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>8. Revocación del Consentimiento</h2>
+            <p>
+                Usted puede revocar el consentimiento que, en su caso, nos haya otorgado para el tratamiento de sus datos 
+                personales. Sin embargo, es importante que tenga en cuenta que no en todos los casos podremos atender su 
+                solicitud o concluir el uso de forma inmediata, ya que es posible que por alguna obligación legal requiramos 
+                seguir tratando sus datos personales.
+            </p>
+            <p>
+                Para revocar su consentimiento, debe enviar su solicitud a través del correo electrónico 
+                <a href="mailto:bosquemevak@gmail.com" style="color: var(--color-accent);">bosquemevak@gmail.com</a> 
+                indicando claramente su deseo de revocar el consentimiento.
+            </p>
+        </section>
+
+        <section>
+            <h2>9. Limitación del Uso o Divulgación de sus Datos</h2>
+            <p>
+                Con objeto de que usted pueda limitar el uso y divulgación de su información personal, le ofrecemos los 
+                siguientes medios:
+            </p>
+            <ul>
+                <li>Enviar un correo electrónico a <a href="mailto:bosquemevak@gmail.com" style="color: var(--color-accent);">bosquemevak@gmail.com</a> solicitando ser excluido de nuestras listas de distribución.</li>
+                <li>Hacer clic en el enlace de "darse de baja" o "unsubscribe" incluido en cualquier comunicación electrónica que le enviemos.</li>
+                <li>No proporcionar datos personales en los formularios de contacto del sitio web.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>10. Cambios a la Política de Privacidad</h2>
+            <p>
+                Bosque Mevak se reserva el derecho de efectuar en cualquier momento modificaciones o actualizaciones a la 
+                presente Política de Privacidad, para atender novedades legislativas, políticas internas o nuevos requisitos 
+                para la prestación u ofrecimiento de nuestros servicios.
+            </p>
+            <p>
+                Las modificaciones o actualizaciones serán notificadas a usted a través de nuestro sitio web 
+                <a href="https://bosquemevak.com" style="color: var(--color-accent);">https://bosquemevak.com</a> 
+                o por los medios de contacto que nos haya proporcionado.
+            </p>
+            <p>
+                Le recomendamos revisar periódicamente esta Política de Privacidad para estar informado sobre cómo protegemos 
+                su información.
+            </p>
+        </section>
+
+        <section>
+            <h2>11. Consentimiento</h2>
+            <p>
+                Al navegar por nuestro sitio web, utilizar nuestros servicios o proporcionar sus datos personales a través 
+                de los formularios de contacto, usted manifiesta su consentimiento expreso para el tratamiento de sus datos 
+                personales conforme a los términos establecidos en esta Política de Privacidad.
+            </p>
+            <p>
+                Si no está de acuerdo con esta Política de Privacidad, le solicitamos abstenerse de utilizar nuestro sitio 
+                web y de proporcionarnos sus datos personales.
+            </p>
+        </section>
+
+        <section>
+            <h2>12. Autoridad Competente</h2>
+            <p>
+                Si considera que su derecho a la protección de datos personales ha sido lesionado por alguna conducta de 
+                nuestra parte, o presume que en el tratamiento de sus datos personales se violó alguna de las disposiciones 
+                de la LFPDPPP, podrá interponer la denuncia o reclamación correspondiente ante el 
+                <strong>Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI)</strong>, 
+                a través de su plataforma: 
+                <a href="https://home.inai.org.mx/" target="_blank" style="color: var(--color-accent);">https://home.inai.org.mx/</a>
+            </p>
+        </section>
+
+        <!-- Sección de contacto -->
+        <div class="contact-info">
+            <h3>¿Tienes dudas sobre tu privacidad?</h3>
+            <p>Estamos aquí para ayudarte. Contáctanos por cualquiera de estos medios:</p>
+            <div class="contact-buttons">
+                <a href="mailto:bosquemevak@gmail.com" class="btn btn-primary">📧 bosquemevak@gmail.com</a>
+                <a href="https://wa.me/523331760258?text=Hola,%20tengo%20una%20duda%20sobre%20la%20Política%20de%20Privacidad" target="_blank" class="btn btn-outline">💬 WhatsApp</a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>BOSQUE MEVAK</h4>
+                <p>Desarrollo inmobiliario que integra cabañas y terrenos en un entorno natural cuidadosamente preservado.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>📍 Tecolotlán, Jalisco, México</p>
+                <p>📧 <a href="mailto:bosquemevak@gmail.com">bosquemevak@gmail.com</a></p>
+                <p>📱 <a href="https://wa.me/523331760258" target="_blank">+52 33 3176 0258</a></p>
+            </div>
+            <div class="footer-section">
+                <h4>Enlaces</h4>
+                <a href="index.html">Inicio</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="index.html#galeria">Galería</a>
+                <a href="index.html#contacto">Contacto</a>
+                <a href="privacidad.html">Política de Privacidad</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Bosque Mevak. Todos los derechos reservados. | 
+                <a href="privacidad.html">Política de Privacidad</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/523331760258?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20Bosque%20Mevak" 
+       class="whatsapp-float" 
+       target="_blank" 
+       title="Contáctanos por WhatsApp">
+        💬
+    </a>
+
+</body>
+</html>
